@@ -1,0 +1,18 @@
+============================= test session starts =============================
+platform win32 -- Python 3.9.12, pytest-8.3.2, pluggy-1.6.0
+rootdir: C:\Project\Task_1
+plugins: allure-pytest-2.15.0, Faker-25.8.0, cov-7.0.0
+collected 16 items
+
+tests\test_bun.py ..                                                     [ 12%]
+tests\test_burger.py .....                                               [ 43%]
+tests\test_database.py .....                                             [ 75%]
+tests\test_ingredient.py ....
+WARNING: Failed to generate report: No data to report.
+
+                                                                         [100%]
+
+=============================== tests coverage ================================
+_______________ coverage: platform win32, python 3.9.12-final-0 _______________
+
+============================= 16 passed in 0.30s ==============================
